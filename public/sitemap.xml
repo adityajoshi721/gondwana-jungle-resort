@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://gondwanajungleresorts.com/</loc></url>
-  <url><loc>https://gondwanajungleresorts.com/tadoba-stay.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://gondwanajungleresorts.com/</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://gondwanajungleresorts.com/media/social-card.jpg</image:loc></image:image><image:image><image:loc>https://gondwanajungleresorts.com/media/resort-aerial.webp</image:loc></image:image><image:image><image:loc>https://gondwanajungleresorts.com/media/pool-day.webp</image:loc></image:image><image:image><image:loc>https://gondwanajungleresorts.com/media/room-3.webp</image:loc></image:image><image:image><image:loc>https://gondwanajungleresorts.com/media/dining.webp</image:loc></image:image><image:image><image:loc>https://gondwanajungleresorts.com/media/amphitheatre.webp</image:loc></image:image></url>
+  <url><loc>https://gondwanajungleresorts.com/tadoba-stay.html</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://gondwanajungleresorts.com/media/room-3.webp</image:loc></image:image><image:image><image:loc>https://gondwanajungleresorts.com/media/pool-night.webp</image:loc></image:image></url>
+  <url><loc>https://gondwanajungleresorts.com/tadoba-safari-guide.html</loc><lastmod>2027-01-01</lastmod></url>
 </urlset>

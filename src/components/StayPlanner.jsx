@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { whatsappLink } from '../site.js';
 const interests = ['Safari planning', 'A quiet escape', 'Family time', 'Photography'];
 export default function StayPlanner() {
   const [interest, setInterest] = useState('Safari planning');
@@ -16,7 +17,7 @@ export default function StayPlanner() {
     <div className="planner-panel"><fieldset><legend>What are you looking forward to?</legend><div className="interest-options">{interests.map(item => <button type="button" key={item} aria-pressed={interest === item} onClick={() => setInterest(item)}>{item}</button>)}</div></fieldset>
       <div className="planner-fields"><label>Your group<select value={guests} onChange={e => setGuests(e.target.value)}>{['1','2','3–4','5–8','9 or more'].map(n => <option key={n}>{n}</option>)}</select></label><label>Travel dates<input value={dates} onChange={e => setDates(e.target.value)} placeholder="Dates or month, if known" maxLength={120} /></label></div>
       <div className="planner-suggestion" aria-live="polite"><span className="eyebrow">An idea for your stay</span><h3>{ideas[interest][0]}</h3><p>{ideas[interest][1]}</p></div>
-      <a className="button" href={`https://wa.me/919921150541?text=${encodeURIComponent(message)}`} target="_blank" rel="noopener noreferrer">Discuss my stay on WhatsApp ↗</a>
+      <a className="button" href={whatsappLink(message)} target="_blank" rel="noopener noreferrer">Discuss my stay on WhatsApp</a>
     </div>
   </div></section>;
 }

@@ -58,3 +58,12 @@ The static 4.7/5 rating comes from Google's indexed listing retrieved on 9 Novem
 Build with `npm run build` or `node scripts/build-site.mjs`. This includes static homepage rendering and generates `dist/analytics-config.js` from `VITE_GA_MEASUREMENT_ID`. Vercel uses this command through `vercel.json`. A plain `vite build` skips those steps.
 
 GA4 is disabled without a valid public measurement ID and only loads after visitor consent. See [the measurement and AI discovery playbook](docs/ANALYTICS-AND-AI-DISCOVERY.md) for activation, event definitions, KPI formulas, reporting and verification. Run `node scripts/verify-analytics.mjs` after a build without an analytics ID. The GA4 property, reports and live receipt verification remain owner setup tasks; no private dashboard or live metrics have been fabricated.
+
+## January 2027 design and search refresh
+
+- The main contact address is frontoffice@gondwanajungleresorts.com. The homepage reads it from `src/site.js`; `index.html`, `public/tadoba-stay.html`, `public/tadoba-safari-guide.html` and `public/privacy.html` repeat it. If EmailJS or Brevo is switched on, set the recipient and sender there too.
+- `/tadoba-safari-guide.html` is a search landing page built from the forest department's official safari page. Recheck its timings, closed days and rules each season, then update the "checked on" date, `dateModified` and `sitemap.xml`.
+- Ratings are shown on the page but deliberately left out of the structured data: Google does not allow businesses to mark up ratings about themselves or copied from other sites.
+- The hero form sends dates to WhatsApp. It does not check live availability.
+- Films load only when a guest presses play. Fonts are served from `public/fonts`.
+- Run `node scripts/verify-seo.mjs` after a build to check titles, descriptions, headings, structured data, links, the sitemap and the contact address on every page.
