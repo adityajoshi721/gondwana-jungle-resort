@@ -25,7 +25,7 @@ export function UpdatesForm({ onSubscribed }) {
       <label className="updates-consent"><input type="checkbox" name="emailConsent" required /> I agree to receive Gondwana email updates and a confirmation email.</label>
       <label className="updates-consent"><input type="checkbox" name="phoneConsent" /> I also agree to occasional phone or text updates at the number provided.</label>
       <div className="honeypot" aria-hidden="true"><label>Website <input name="website" tabIndex="-1" autoComplete="off" /></label></div>
-      <button className="button" type="submit" disabled={busy || success}>{busy ? 'Submitting…' : success ? 'Check your inbox' : 'Subscribe to updates ↗'}</button>
+      <button className="button" type="submit" disabled={busy || success}>{busy ? 'Submitting…' : success ? 'Check your inbox' : 'Subscribe to updates'}</button>
       <p className="updates-small">Your details are sent to our subscription provider only when you submit. Read our <a href="/privacy.html">privacy information</a>.</p><p role="status" aria-live="polite">{message}</p>
     </form>;
 }

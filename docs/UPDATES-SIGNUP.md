@@ -9,3 +9,7 @@ In the Vercel project's Production environment, set `BREVO_API_KEY` (secret/encr
 Before launch, submit a test address the resort controls, confirm it, check the list and optional `SMS_CONSENT` attribute, verify unsubscribe, and verify contact details are absent from GA4 and Vercel logs. Avoid using a real visitor's details for testing. Keep the list separate from operational enquiry contacts. Review the privacy page with the resort owner and legal adviser before sending campaigns.
 
 [Brevo double-opt-in API](https://developers.brevo.com/reference/create-doi-contact)
+
+## Popup timing
+
+Since January 2027 the homepage popup appears only after 40 seconds and 60% of the page, and never over a form, film or enquiry section. Google can rank pages lower when a popup covers the content on arrival. The signup section near the footer is always available. The timing is set in `src/components/WelcomeSignup.jsx`.

@@ -40,7 +40,7 @@ GA4 estimates consented browser/device users, not every person. Consent refusals
 | Error rate | Users with form_error divided by starters | Separate validation and email-provider failures |
 | Email success | Successful email-submit users divided by email-attempt users | Provider acceptance, not delivery or booking |
 | Abandonment | Starters without later attempt in same session divided by starters | Ordered session funnel, not raw event subtraction |
-| Video starts | Users starting each video | Includes autoplay; not deliberate interest |
+| Video starts | Users starting each video | Films start only when a guest presses play (since January 2027) |
 | Video unmutes | Unmuting users divided by starters | Stronger intent signal |
 | Video progress | Users reaching milestone divided by starters | Playback position; seeking can inflate; loops deduplicated |
 | Channel conversion | Intent users or sessions divided by channel users or sessions | Keep denominator consistent |
